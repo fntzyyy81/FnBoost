@@ -1,5 +1,15 @@
 # FnBoost
 Ferramenta experimental para otimização do Windows e desempenho em jogos. Ajustes de sistema, medição de FPS e ferramentas de manutenção. Versão de teste — em desenvolvimento.
+## Como usar
+1. Baixe o `FnBoost.exe` em **Releases**.
+2. Abra e aceite o pedido de administrador.
+3. Crie um ponto de restauração antes de ligar as chaves.
+
+**Atenção:** versão beta. O programa altera o registro do Windows e não é assinado, então o SmartScreen pode avisar. Apps removidos só voltam pela Microsoft Store.
+
+## Créditos
+[PresentMon](https://github.com/GameTechDev/PresentMon) (MIT) e [Plus Jakarta Sans](https://github.com/tokotype/PlusJakartaSans) (OFL).
+
 <img width="1655" height="865" alt="Captura de tela 2026-12-23 214642" src="https://github.com/user-attachments/assets/95d2f1fd-2042-45ea-978c-56b24cddbdc7" />
 <img width="1606" height="771" alt="Captura de tela 2026-12-23 214657" src="https://github.com/user-attachments/assets/24545648-4a34-4d35-b06f-f3202e476e83" />
 <img width="1450" height="781" alt="Captura de tela 2026-12-23 214707" src="https://github.com/user-attachments/assets/040a5570-acf3-48c2-ad4e-a6934fad85f7" />
